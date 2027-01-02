@@ -12,6 +12,15 @@
 
 <br>
 
+<a href="https://jetpackcity.com"><img src="assets/jetpack-city.svg" alt="Jetpack City: ride a bike or fly a jetpack through a real city, right in your browser. Play now" width="100%"></a>
+
+<p align="center">
+  <b><a href="https://jetpackcity.com">Play</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/dannomayernotabot/jetpack-city">Code</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/dannomayernotabot/jetpack-city#add-your-own-city">Add your own city</a></b><br>
+  <sub>My side project: a free, open-source 3D game built from open map data. Start in Seattle, Detroit, Nantes, Mumbai or Steamboat Springs.</sub>
+</p>
+
+<br>
+
 <img src="assets/terminal.svg" alt="Terminal: whoami, what I'm working on now, and my career log" width="100%">
 
 <br>
@@ -30,8 +39,9 @@
 | :-- | :-- | :-- |
 | `01` | **[Pulse Security AI](https://pulsesecurity.ai)** | Founding engineer, leading agentic system development · 2025 to now |
 | `02` | **Google Threat Intelligence** | Security engineering across Respond Software, Mandiant and Google · 2020 to 2025 |
-| `03` | **[HumanLayer](https://github.com/humanlayer/humanlayer/pulls?q=is%3Apr+author%3Adannomayernotabot)** | Open source · Dec 2026 |
-| `04` | **[Gas Town](https://github.com/gastownhall/gastown/pulls?q=is%3Apr+author%3Adannomayernotabot)** | Open source · 14 merged PRs · 2026 |
+| `03` | **[Jetpack City](https://github.com/dannomayernotabot/jetpack-city)** | Side project · 3D ride through real cities · 2026 to now |
+| `04` | **[HumanLayer](https://github.com/humanlayer/humanlayer/pulls?q=is%3Apr+author%3Adannomayernotabot)** | Open source · Dec 2026 |
+| `05` | **[Gas Town](https://github.com/gastownhall/gastown/pulls?q=is%3Apr+author%3Adannomayernotabot)** | Open source · 14 merged PRs · 2026 |
 
 ### ✦ Stack
 
